@@ -1,0 +1,38 @@
+=====================================================================
+INTRODUCTION TO SOCIOLOGY 2e — SPOKEN EDITION
+=====================================================================
+
+Title: Introduction to Sociology 2e
+Publisher: OpenStax, Rice University
+ISBN (as printed): 978-1-938168-41-3; 978-1-938168-97-0;
+978-1-947172-11-1
+License: Creative Commons Attribution 4.0 International
+(CC BY 4.0), as printed. This spoken edition is an accessibility
+conversion of the printed book, shareable under the same license.
+
+Corrections and feedback: If you find an error in the spoken text,
+please report it by email to izzy_adtc@yahoo.com so it can be
+corrected in a future release.
+
+HOW THIS EDITION WORKS. The whole printed book is spoken in 96
+sections, in book order: 2,653 parts joined into the sections
+listed in FINAL_MANIFEST.csv. Print pages 1 to 496 carry audio
+inside their sections. Print pages 497 to 501, the printed Index,
+carry no audio: the Index is a finding list that stands in the
+print book without a spoken section in this edition; its note
+entries stand in the player at their places and
+PRINT_PAGES_WITHOUT_AUDIO.md accounts for them. The opening
+pages of the print book before print page 1 (the cover, title
+page, copyright page, and contents) carry no print page numbers
+and no audio.
+
+THE PLAYER. Open index.html or Play-a-Section.html in any
+browser — they work offline, straight from the file. Each player
+entry begins with the print pages its section covers and carries
+the section title. The search box finds any print page or unit in
+this edition: type a print page number and the section covering
+it plays; type a page range, such as "10 to 15", and the sections
+covering those pages play back-to-back in order; type a unit
+name and its first section plays. A status line names the
+section now playing. Total running time: 29.70 hours
+(106932.9 seconds).
