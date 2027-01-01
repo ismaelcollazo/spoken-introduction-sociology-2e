@@ -1,7 +1,6 @@
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — PREFACE
 Preface
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 ---------------------------------------------------------------------
@@ -154,7 +153,6 @@ All photos and images were licensed under a Creative Commons Attribution (CC-BY)
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — CHAPTER 1: AN INTRODUCTION TO SOCIOLOGY — INTRODUCTION
 Introduction to Sociology
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 FIGURE 1.1. Caption: Sociologists study how society affects people and how people affect society. (Photo courtesy of Diego Torres Silvestre/flickr)
@@ -170,7 +168,6 @@ At a rock concert, for example, some may enjoy singing along, others prefer to s
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 1.1
 What Is Sociology?
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -328,7 +325,6 @@ sociology — the systematic study of society and social interaction
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 1.2
 The History of Sociology
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -551,7 +547,6 @@ verstehen — a German word that means to understand in a deep way
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 1.3
 Theoretical Perspectives
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -810,7 +805,6 @@ theory — a proposed explanation about social interactions or society
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 1.4
 Why Study Sociology?
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -906,7 +900,6 @@ Department of Sociology, University of Alabama. N.d. Is Sociology Right for You?
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — CHAPTER 2: SOCIOLOGICAL RESEARCH — INTRODUCTION
 Introduction to Sociological Research
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 FIGURE 2.1. Caption: Many believe that crime rates go up during the full moon, but scientific research does not support this conclusion. (Photo courtesy of Jubula 2/flickr)
@@ -936,7 +929,6 @@ meta-analysis — a technique in which the results of virtually all previous stu
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 2.1
 Approaches to Sociological Research
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -1110,7 +1102,6 @@ validity — the degree to which a sociological measure accurately reflects the 
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 2.2
 Research Methods
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -1489,7 +1480,6 @@ surveys — collect data from subjects who respond to a series of questions abou
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 2.3
 Ethical Concerns
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -1573,7 +1563,6 @@ value neutrality — a practice of remaining impartial, without bias or judgment
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — CHAPTER 3: CULTURE — INTRODUCTION
 Introduction to Culture
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 FIGURE 3.1. Caption: People adhere to various rules and standards that are created and maintained in culture, such as giving a high five to someone. (Photo courtesy of Chris Barnes/flickr)
@@ -1594,7 +1583,6 @@ society — people who live in a definable community and who share a culture
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 3.1
 What Is Culture?
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -1771,7 +1759,6 @@ xenocentrism — a belief that another culture is superior to one’s own
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 3.2
 Elements of Culture
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -1994,7 +1981,6 @@ values — a culture’s standard for discerning what is good and just in societ
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 3.3
 Pop Culture, Subculture, and Cultural Change
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -2201,7 +2187,6 @@ subcultures — groups that share a specific identification, apart from a societ
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 3.4
 Theoretical Perspectives on Culture
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -2277,7 +2262,6 @@ SHORT ANSWER
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — CHAPTER 4: SOCIETY AND SOCIAL INTERACTION — INTRODUCTION
 Introduction to Society and Social Interaction
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 FIGURE 4.1. Caption: Sociologists study how societies interact with the environment and how they use technology. (Photo courtesy of Garry Knight/flickr)
@@ -2300,7 +2284,6 @@ Maasai Association. “Facing the Lion.” Retrieved January 4, 2012 (http://www
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 4.1
 Types of Societies
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -2343,7 +2326,7 @@ The program has brought light to over 450,000 people in 1,015 villages. The envi
 
 FIGURE 4.3. Caption: Otherwise skeptical or hesitant villagers are more easily convinced of the value of the solar project when they realize that the “solar engineers” are their local grandmothers. (Photo courtesy of Abri le Roux/flickr)
 The publisher's own description of this figure: Alt text: A photo of a family of villagers in Africa in front of a solar panel on top of a roof
-Description from the printed figure: A colour photograph in daylight under a cloudy sky. A group of villagers — women and children, one woman holding a baby — stands in a row in front of a low building walled with corrugated metal sheets. On the building's roof behind them stands a tilted solar installation: a dark panel array with a cylindrical tank, the solar project equipment the caption refers to. The publisher alt text is carried verbatim above, including its opening words 'Alt text:' as they stand in figure_census.json.
+Description from the printed figure: A colour photograph in daylight under a cloudy sky. A group of villagers — women and children, one woman holding a baby — stands in a row in front of a low building walled with corrugated metal sheets. On the building's roof behind them stands a tilted solar installation: a dark panel array with a cylindrical tank, the solar project equipment the caption refers to. The publisher alt text is carried verbatim above, including its opening words 'Alt text:'.
 
 
 ---------------------------------------------------------------------
@@ -2468,7 +2451,6 @@ society — a group of people who live in a definable community and share the sa
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 4.2
 Theoretical Perspectives on Society
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -2682,7 +2664,6 @@ social integration — how strongly a person is connected to his or her social g
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 4.3
 Social Constructions of Reality
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -2822,7 +2803,6 @@ Thomas theorem — how a subjective reality can drive events to develop in accor
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — CHAPTER 5: SOCIALIZATION — INTRODUCTION
 Introduction to Socialization
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 FIGURE 5.1. Caption: Socialization is the way we learn the norms and beliefs of our society. From our earliest family and play experiences, we are made aware of societal values and expectations. (Photo courtesy of woodleywonderworks/flickr)
@@ -2866,7 +2846,6 @@ socialization — the process wherein people come to understand societal norms a
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 5.1
 Theories of Self-Development
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -3046,7 +3025,6 @@ self — a person’s distinct sense of identity as developed through social int
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 5.2
 Why Socialization Matters
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -3159,7 +3137,6 @@ nurture — the role that our social environment plays in self-development
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 5.3
 Agents of Socialization
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -3362,7 +3339,6 @@ peer group — a group made up of people who are similar in age and social statu
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 5.4
 Socialization Across the Life Course
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -3491,7 +3467,6 @@ resocialization — the process by which old behaviors are removed and new behav
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — CHAPTER 6: GROUPS AND ORGANIZATION — INTRODUCTION
 Introduction to Groups and Organizations
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 Over the past decade, a grassroots effort to raise awareness of certain political issues has gained in popularity. As a result, Tea Party groups have popped up in nearly every community across the country. The followers of the Tea Party have charged themselves with calling “awareness to any issue which challenges the security, sovereignty, or domestic tranquility of our beloved nation, the United States of America” (Tea Party, Inc. 2014). The group takes its name from the famous so-called Tea Party that occurred in Boston Harbor in 1773. Its membership includes people from all walks of life who are taking a stand to protect their values and beliefs. Their beliefs tend to be anti-tax, anti-big government, pro-gun, and generally politically conservative.
@@ -3524,7 +3499,6 @@ Tea Party, Inc. 2014. "Tea Party." Retrieved December 11, 2014 (http://www.teapa
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 6.1
 Types of Groups
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -3724,7 +3698,6 @@ secondary groups — larger and more impersonal groups that are task-focused and
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 6.2
 Group Size and Structure
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -3904,7 +3877,6 @@ triad — a three-member group
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 6.3
 Formal Organizations
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -4102,7 +4074,6 @@ utilitarian organizations — organizations that are joined to fill a specific m
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — CHAPTER 7: DEVIANCE, CRIME, AND SOCIAL CONTROL — INTRODUCTION
 Introduction to Deviance, Crime, and Social Control
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 FIGURE 7.1. Caption: Washington is one of several states where marijuana use has been legalized, decriminalized, or approved for medical use. (Photo courtesy of Dominic Simpson/flickr)
@@ -4131,7 +4102,6 @@ Motel, Seth. 2014. “6 Facts About Marijuana.” Pew Research Center: FactTank:
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 7.1
 Deviance and Control
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -4267,7 +4237,6 @@ social order — an arrangement of practices and behaviors on which society’s 
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 7.2
 Theoretical Perspectives on Deviance
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -4567,7 +4536,6 @@ strain theory — a theory that addresses the relationship between having social
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 7.3
 Crime and the Law
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -4780,7 +4748,6 @@ violent crimes — crimes based on the use of force or the threat of force
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — CHAPTER 8: MEDIA AND TECHNOLOGY — INTRODUCTION
 Introduction to Media and Technology
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 FIGURE 8.1. Caption: Facebook, Twitter, and Instagram are just a few examples of social media that increasingly shape how we interact with the world. (Photo courtesy of Khalid Albaih/flickr)
@@ -4798,7 +4765,6 @@ These are some of the questions that interest sociologists. How might we examine
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 8.1
 Technology Today
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -4971,7 +4937,6 @@ technology — the application of science to solve problems in daily life
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 8.2
 Media and Technology in Society
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -5232,7 +5197,6 @@ utility patents — patents that are granted for the invention or discovery of a
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 8.3
 Global Implications of Media and Technology
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -5395,7 +5359,6 @@ technological globalization — the cross-cultural development and exchange of t
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 8.4
 Theoretical Perspectives on Media and Technology
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -5623,7 +5586,6 @@ technophiles — those who see technology as symbolizing the potential for a bri
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — CHAPTER 9: SOCIAL STRATIFICATION IN THE UNITED STATES — INTRODUCTION
 Introduction to Social Stratification in the United States
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 FIGURE 9.1. Caption: This house, formerly owned by the famous television producer, Aaron Spelling, was for a time listed for $150 million dollars. It is considered one of the most extravagant homes in the United States, and is a testament to the wealth generated in some industries. (Photo courtesy of Atwater Village Newbie/flickr)
@@ -5650,7 +5612,6 @@ Huot, Anne E. 2014. "A Commitment to Making College Accessible to First-Generati
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 9.1
 What Is Social Stratification?
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -5857,7 +5818,6 @@ wealth — the value of money and assets a person has from, for example, inherit
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 9.2
 Social Stratification and Mobility in the United States
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -6095,7 +6055,6 @@ upward mobility — an increase—or upward shift—in social class
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 9.3
 Global Stratification and Inequality
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -6205,7 +6164,6 @@ global stratification — a comparison of the wealth, economic stability, status
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 9.4
 Theoretical Perspectives on Social Stratification
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -6332,7 +6290,6 @@ Davis-Moore thesis — a thesis that argues some social stratification is a soci
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — CHAPTER 10: GLOBAL INEQUALITY — INTRODUCTION
 Introduction to Global Inequality
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 FIGURE 10.1. Caption: Contemporary economic development often follows a similar pattern around the world, best described as a growing gap between the haves and have-nots. (Photo courtesy of Alicia Nijdam/Wikimedia Commons)
@@ -6361,7 +6318,6 @@ Korzeniewicz, Robert, and Timothy Patrick Moran. 2009. Unveiling Inequality: A W
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 10.1
 Global Stratification and Classification
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -6595,7 +6551,6 @@ third world — a term from the Cold War era that refers to poor, unindustrializ
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 10.2
 Global Wealth and Poverty
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -6823,7 +6778,6 @@ underground economy — an unregulated economy of labor and goods that operates 
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 10.3
 Theoretical Perspectives on Global Stratification
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -6940,7 +6894,6 @@ modernization theory — a theory that low-income countries can improve their gl
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — CHAPTER 11: RACE AND ETHNICITY — INTRODUCTION
 Introduction to Race and Ethnicity
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 FIGURE 11.1. Caption: Do you think race played a role in Trayvon Martin’s death or in the public reaction to it? Do you think race had any influence on the initial decision not to arrest George Zimmerman, or on his later acquittal? (Photo courtesy of Ryan Vaarsi/flickr)
@@ -6961,7 +6914,6 @@ racial profiling — the use by law enforcement of race alone to determine wheth
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 11.1
 Racial, Ethnic, and Minority Groups
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -7091,7 +7043,6 @@ subordinate group — a group of people who have less power than the dominant gr
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 11.2
 Stereotypes, Prejudice, and Discrimination
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -7263,7 +7214,6 @@ white privilege — the benefits people receive simply by being part of the domi
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 11.3
 Theories of Race and Ethnicity
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -7359,7 +7309,6 @@ intersection theory — theory that suggests we cannot separate the effects of r
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 11.4
 Intergroup Relationships
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -7513,7 +7462,6 @@ segregation — the physical separation of two groups, particularly in residence
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 11.5
 Race and Ethnicity in the United States
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -7854,7 +7802,6 @@ model minority — the stereotype applied to a minority group that is seen as re
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — CHAPTER 12: GENDER, SEX, AND SEXUALITY — INTRODUCTION
 Introduction to Gender, Sex, and Sexuality
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 FIGURE 12.1. Caption: Some children may learn at an early age that their gender does not correspond with their sex. (Photo courtesy of Rajesh Kumar/flickr)
@@ -7881,7 +7828,6 @@ Maugh, Thomas H., III. 2009. “Row Over South African Athlete Highlights Ambigu
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 12.1
 Sex and Gender
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -8092,7 +8038,6 @@ transgender — an adjective that describes individuals who identify with the be
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 12.2
 Gender
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -8344,7 +8289,6 @@ social construction of sexuality — socially created definitions about the cult
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 12.3
 Sex and Sexuality
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -8578,7 +8522,6 @@ sexuality — a person’s capacity for sexual feelings
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — CHAPTER 13: AGING AND THE ELDERLY — INTRODUCTION
 Introduction to Aging and the Elderly
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 Madame Jeanne Calment of France was the world's oldest living person until she died at 122 years old; there are currently six women in the world whose ages are well documented as 115 years or older (Diebel 2014).
@@ -8614,7 +8557,6 @@ supercentenarians — people 110 of age or older
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 13.1
 Who Are the Elderly? Aging in Society
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -8900,7 +8842,6 @@ social gerontology — a specialized field of gerontology that examines the soci
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 13.2
 The Process of Aging
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -9161,7 +9102,6 @@ thanatology — the systematic study of death and dying
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 13.3
 Challenges Facing the Elderly
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -9368,7 +9308,6 @@ senescence — the aging process, including biological, intellectual, emotional,
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 13.4
 Theoretical Perspectives on Aging
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -9582,7 +9521,6 @@ subculture of aging theory — a theory that focuses on the shared community cre
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — CHAPTER 14: MARRIAGE AND FAMILY — INTRODUCTION
 Introduction to Marriage and Family
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 FIGURE 14.1. Caption: What constitutes a family nowadays? (Photo courtesy of Michael/flickr)
@@ -9619,7 +9557,6 @@ Useem, Andrea. 2007. “What to Expect When You’re Expecting a Co-Wife.” Sla
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 14.1
 What Is Marriage? What Is a Family?
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -9879,7 +9816,6 @@ unilateral descent — the tracing of kinship through one parent only.
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 14.2
 Variations in Family Life
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -10087,7 +10023,6 @@ nuclear family — two parents (traditionally a married husband and wife) and ch
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 14.3
 Challenges Families Face
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -10351,7 +10286,6 @@ shaken-baby syndrome — a group of medical symptoms such as brain swelling and 
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — CHAPTER 15: RELIGION — INTRODUCTION
 Introduction to Religion
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 FIGURE 15.1. Caption: Religions come in many forms, such as this large megachurch. (Photo courtesy of ToBeDaniel/Wikimedia Commons)
@@ -10379,7 +10313,6 @@ religion — a system of beliefs, values, and practices concerning what a person
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 15.1
 The Sociological Approach to Religion
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -10582,7 +10515,6 @@ religious rituals — behaviors or practices that are either required for or exp
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 15.2
 World Religions
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -10834,7 +10766,6 @@ totemism — the belief in a divine connection between humans and other natural 
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 15.3
 Religion in the United States
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -10978,7 +10909,6 @@ megachurch — a Christian church that has a very large congregation averaging m
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — CHAPTER 16: EDUCATION — INTRODUCTION
 Introduction to Education
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 FIGURE 16.1. Caption: Students who do graduate from college are likely to begin a career in debt. (Photo courtesy of Kevin Dooley/flickr)
@@ -11015,7 +10945,6 @@ Simon, R David. 1995. Social Problems and the Sociological Imagination: A Paradi
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 16.1
 Education around the World
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -11182,7 +11111,6 @@ universal access — the equal ability of all people to participate in an educat
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 16.2
 Theoretical Perspectives on Education
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -11432,7 +11360,6 @@ tracking — a formalized sorting system that places students on “tracks” (a
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 16.3
 Issues in Education
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -11649,7 +11576,6 @@ No Child Left Behind Act — an act that requires states to test students in pre
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — CHAPTER 17: GOVERNMENT AND POLITICS — INTRODUCTION
 Introduction to Government and Politics
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 FIGURE 17.1. Caption: In 2011, thousands of Egyptian citizens demonstrated in the streets and protested political repression by Egyptian President Hosni Mubarak (Photo courtesy of Jonathan Rashad/flickr)
@@ -11670,7 +11596,6 @@ World Health Organization. 2012. “Libya Crisis; August 2011 Update” Retrieve
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 17.1
 Power and Authority
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -11862,7 +11787,6 @@ traditional authority — power legitimized on the basis of long-standing custom
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 17.2
 Forms of Government
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -12040,7 +11964,6 @@ totalitarian dictatorship — an extremely oppressive form of dictatorship in wh
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 17.3
 Politics in the United States
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -12172,7 +12095,6 @@ politics — a means of studying a nation’s or group’s underlying social nor
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 17.4
 Theoretical Perspectives on Government and Power
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -12318,7 +12240,6 @@ power elite — a small group of powerful people who control much of a society
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — CHAPTER 18: WORK AND THE ECONOMY — INTRODUCTION
 Introduction to Work and the Economy
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 FIGURE 18.1. Caption: Today, employees are working harder than ever in offices and other places of employment. (Photo courtesy of Juhan Sonin/flickr)
@@ -12386,7 +12307,6 @@ organic solidarity — a form of social cohesion that arises out of the mutual i
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 18.1
 Economic Systems
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -12778,7 +12698,6 @@ subsistence farming — farming where farmers grow only enough to feed themselve
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 18.2
 Globalization and the Economy
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -12942,7 +12861,6 @@ xenophobia — an illogical fear and even hatred of foreigners and foreign goods
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 18.3
 Work in the United States
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -13146,7 +13064,6 @@ underemployment — a state in which a person accepts a lower paying, lower stat
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — CHAPTER 19: HEALTH AND MEDICINE — INTRODUCTION
 Introduction to Health and Medicine
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 FIGURE 19.1. Caption: Medical personnel are at the front lines of extremely dangerous work. Personal protective clothing is essential for any health worker entering an infection zone, as shown by these trainees for the UK's National Health Service. (Photo courtesy of DFID - UK Department for International Development/flickr)
@@ -13189,7 +13106,6 @@ Zacharyczuk, Colleen. 2011. “Myriad causes contributed to California pertussis
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 19.1
 The Social Construction of Health
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -13322,7 +13238,6 @@ stigmatization of illness — illnesses that are discriminated against and whose
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 19.2
 Global Health
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -13435,7 +13350,6 @@ social epidemiology — the study of the causes and distribution of diseases
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 19.3
 Health in the United States
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -13690,7 +13604,6 @@ stigmatization — the act of spoiling someone's identity; they are labeled as d
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 19.4
 Comparative Health and Medicine
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -13853,7 +13766,6 @@ universal healthcare — a system that guarantees healthcare coverage for everyo
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 19.5
 Theoretical Perspectives on Health and Medicine
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -13965,7 +13877,6 @@ sick role — the pattern of expectations that define appropriate behavior for t
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — CHAPTER 20: POPULATION, URBANIZATION, AND THE ENVIRONMENT — INTRODUCTION
 Introduction to Population, Urbanization, and the Environment
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 FIGURE 20.1. Caption: Sights like this are common for anyone who lives near the water, creating problems not only for the residents but also for the health of ecosystems. (Photo courtesy of Jim Linwood/flickr)
@@ -14013,7 +13924,6 @@ fracking — hydraulic fracturing, a method used to recover gas and oil from sha
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 20.1
 Demography and Population
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -14242,7 +14152,6 @@ zero population growth — a theoretical goal in which the number of people ente
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 20.2
 Urbanization
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -14483,7 +14392,6 @@ white flight — the migration of economically secure white people from racially
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 20.3
 The Environment and Society
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -14780,7 +14688,6 @@ pollution — the introduction of contaminants into an environment at levels tha
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — CHAPTER 21: SOCIAL MOVEMENTS AND SOCIAL CHANGE — INTRODUCTION
 Introduction to Social Movements and Social Change
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 FIGURE 21.1. Caption: In many ways, this mask, which perhaps became infamous due to its use by the "hacktivist" group Anonymous, has come to stand for revolution and social change around the world. (Photo courtesy of Coco Curranski/flickr)
@@ -14819,7 +14726,6 @@ NAACP. 2011. “100 Years of History.” Retrieved December 21, 2011 (http://www
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 21.1
 Collective Behavior
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -15005,7 +14911,6 @@ value-added theory — a functionalist perspective theory that posits that sever
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 21.2
 Social Movements
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES
@@ -15303,7 +15208,6 @@ social movement — a purposeful organized group hoping to work toward a common 
 =====================================================================
 INTRODUCTION TO SOCIOLOGY 2e (OpenStax) — SECTION 21.3
 Social Change
-Accessible spoken edition — converted from the book's staged CNXML source (Stage 1).
 =====================================================================
 
 LEARNING OBJECTIVES

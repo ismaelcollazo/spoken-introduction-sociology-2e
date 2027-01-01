@@ -34,5 +34,5 @@ this edition: type a print page number and the section covering
 it plays; type a page range, such as "10 to 15", and the sections
 covering those pages play back-to-back in order; type a unit
 name and its first section plays. A status line names the
-section now playing. Total running time: 29.70 hours
-(106932.9 seconds).
+section now playing. Total running time: 29.56 hours
+(106426.8 seconds).

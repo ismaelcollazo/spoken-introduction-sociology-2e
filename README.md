@@ -5,7 +5,7 @@ This is a spoken edition of Introduction to Sociology 2e, produced by OpenStax, 
 ## What is included
 
 - Print pages 1 to 496, spoken in 96 sections, in book order — the whole printed book, from the Preface through Chapter 21 — except print pages 497 to 501 (the printed Index), recorded below.
-- 29.7 hours of audio in all.
+- 29.6 hours of audio in all.
 - The full text of the spoken edition, in Introduction_to_Sociology_2e_ACCESSIBLE.txt.
 - A list of every section, its print pages, and its length, in FINAL_MANIFEST.csv.
 
